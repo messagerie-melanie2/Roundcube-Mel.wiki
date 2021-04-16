@@ -7,7 +7,7 @@ Pages de documentation du Webmail
 ## Configuration
 
 - Pour la configuration du webmail, voir [configuration webmail](Configuration)
-- Pour la configuration de l'ORM, voir [configuration orm](https://forge.dgfip.finances.rie.gouv.fr/dinsic/mce/orm/-/wikis/Configuration-de-la-lib-ORM-0.6)
+- Pour la configuration de l'ORM, voir [configuration orm](https://github.com/messagerie-melanie2/ORM-M2/wiki/Configuration-de-la-lib-ORM-0.6)
 - Pour la configuration des plugins, voir [plugins](Plugins)
 - Pour la configuration PHP, voir [php](php)
 
