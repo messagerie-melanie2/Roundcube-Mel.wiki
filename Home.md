@@ -47,6 +47,10 @@ Le schéma de la base de données Roundcube peut évoluer au fil du temps, il fa
 
 Pour identifier les mises a jour à appliquer il est possible de se référer à la valeur de `roundcube-version` dans la table `system`. Tous les updates après cette date doivent être appliquer.
 
+### Initialisation de la base de données de l'ORM
+
+Pour un fonctionnement optimal du Bnum, une seconde base de données doit être initialisée. Il s'agit de la base de données de l'ORM permettant le stockage des agendas, contacts, tâches et espaces de travail des utilisateurs. Pour l'initialisation il faut suivre la [documentation de l'orm](https://github.com/messagerie-melanie2/ORM-M2/wiki/Initialisation-de-la-base-de-donn%C3%A9es-de-l'ORM).
+
 ## Liste des plugins
 
 Voir [plugins du Bnum](Plugins)
