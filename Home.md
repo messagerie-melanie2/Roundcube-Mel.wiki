@@ -7,9 +7,9 @@ Pages de documentation du Bnum
 ### Pré-requis
 
 Le Bnum MCE est basé sur le produit open-source Roundcube. Pour fonctionner voici les besoins :
- - serveur IMAP (Cyrus, Dovecot, ...), voir la partie [cœur de messagerie de la MCE](https://forge.dgfip.finances.rie.gouv.fr/dinsic/mce/doc/-/wikis/Le-coeur-de-messagerie/1-Description-du-coeur-de-messagerie)
- - serveur SMTP (Postfix, ...), voir la partie [cœur de messagerie de la MCE](https://forge.dgfip.finances.rie.gouv.fr/dinsic/mce/doc/-/wikis/Le-coeur-de-messagerie/1-Description-du-coeur-de-messagerie)
- - serveur d'annuaire LDAP (OpenLDAP, ...), voir la partie [annuaire technique de la MCE](https://forge.dgfip.finances.rie.gouv.fr/dinsic/mce/doc/-/wikis/Le-coeur-de-messagerie/2-L'annuaire-technique)
+ - serveur IMAP (Cyrus, Dovecot, ...), voir la partie [cœur de messagerie de la MCE](https://forge.dgfip.finances.rie.gouv.fr/dinsic/mce/doc/-/wikis/Le-coeur-de-messagerie/1-Description-du-coeur-de-messagerie) sur la forge MCE
+ - serveur SMTP (Postfix, ...), voir la partie [cœur de messagerie de la MCE](https://forge.dgfip.finances.rie.gouv.fr/dinsic/mce/doc/-/wikis/Le-coeur-de-messagerie/1-Description-du-coeur-de-messagerie) sur la forge MCE
+ - serveur d'annuaire LDAP (OpenLDAP, ...), voir la partie [annuaire technique de la MCE](https://forge.dgfip.finances.rie.gouv.fr/dinsic/mce/doc/-/wikis/Le-coeur-de-messagerie/2-L'annuaire-technique) sur la forge MCE
  - une base de données Postgresql (voir l'initialisation des schémas ci-dessous)
  - un serveur web (Apache, Nginx, ...), voir les recommandations de la MCE
  - un serveur PHP, version recommandée actuelle : 7.3 (voir [php](php) pour plus de détails)
