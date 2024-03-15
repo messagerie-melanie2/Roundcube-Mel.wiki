@@ -1,5 +1,4 @@
-[Retour doc Webmail](https://forge.dgfip.finances.rie.gouv.fr/dinsic/mce/webmail/-/wikis/home) | [Retour doc MCE](https://forge.dgfip.finances.rie.gouv.fr/dinsic/mce/doc/-/wikis/home)
-
+[Retour doc Webmail](https://github.com/messagerie-melanie2/Roundcube-Mel/wiki)
 ## Versions
 
 Voici la liste des version PHP supportées officiellement en fonction des version du webmail
