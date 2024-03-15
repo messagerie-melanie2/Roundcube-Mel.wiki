@@ -22,15 +22,6 @@ Récupérer la dernière [release](https://github.com/messagerie-melanie2/Roundc
 
 Une documentation d'installation complète est fournie par Roundcube : [documentation](https://github.com/roundcube/roundcubemail/wiki/Installation)
 
-## Configuration
-
-Plusieurs configurations sont nécessaires pour un fonctionnement optimal du Bnum : la configuration générale de Roundcube, la configuration des plugins, la configuration de l'ORM :
-
-- Pour la configuration générale, voir [configuration Bnum](Configuration)
-- Pour la configuration de l'ORM, voir [configuration orm](https://github.com/messagerie-melanie2/ORM-M2/wiki/Configuration-de-la-lib-ORM-0.6)
-- Pour la configuration des plugins, voir [plugins du Bnum](Plugins)
-- Pour la configuration PHP, voir [php](php)
-
 ## Base de données
 
 ### Initialisation
@@ -50,6 +41,15 @@ Pour identifier les mises a jour à appliquer il est possible de se référer à
 ### Initialisation de la base de données de l'ORM
 
 Pour un fonctionnement optimal du Bnum, une seconde base de données doit être initialisée. Il s'agit de la base de données de l'ORM permettant le stockage des agendas, contacts, tâches et espaces de travail des utilisateurs. Pour l'initialisation il faut suivre la [documentation de l'orm](https://github.com/messagerie-melanie2/ORM-M2/wiki/Initialisation-de-la-base-de-donn%C3%A9es-de-l'ORM).
+
+## Configuration
+
+Plusieurs configurations sont nécessaires pour un fonctionnement optimal du Bnum : la configuration générale de Roundcube, la configuration des plugins, la configuration de l'ORM :
+
+- Pour la configuration générale, voir [configuration Bnum](Configuration)
+- Pour la configuration de l'ORM, voir [configuration orm](https://github.com/messagerie-melanie2/ORM-M2/wiki/Configuration-de-la-lib-ORM-0.6)
+- Pour la configuration des plugins, voir [plugins du Bnum](Plugins)
+- Pour la configuration PHP, voir [php](php)
 
 ## Liste des plugins
 
