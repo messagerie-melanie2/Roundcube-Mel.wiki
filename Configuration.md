@@ -1,3 +1,5 @@
+[Retour doc Webmail](https://github.com/messagerie-melanie2/Roundcube-Mel/wiki)
+
 ## Fichier de configuration
 
 La configuration générale du webmail doit se faire dans le fichier `config/config.inc.php`  
@@ -111,6 +113,28 @@ Clé DES utilisé pour chiffrer le mot de passe en session, utiliser une chaine 
 $config['des_key'] = '6ztWPvSfQ8Pa2SvVBWegduhU';
 ```
 
+### plugins
+
+Tableau contenant la liste des plugins activés dans le Bnum (pour la liste complète des plugins disponibles, voir [plugins du Bnum](Bnum/Plugins))
+
+```
+// List of active plugins (in plugins/ directory)
+$config['plugins'] = array(
+    'mel_courrielleur',
+    'mel_commentaire',
+    'mel_logs',
+    'mel');
+```
+
+### skin
+
+Thème a utiliser par défaut, la seul skin compatible avec le Bnum actuellement est mel_elastic
+
+```
+// skin name: folder from skins/
+$config['skin'] = 'mel_elastic';
+```
+
 ## Configurations recommandées
 
 ### dont_override
@@ -126,9 +150,9 @@ $config['dont_override'] = array(
     'addressbook_pagesize',
     'mail_pagesize',
     'drafts_mbox',
-	'sent_mbox',
-	'junk_mbox',
-	'trash_mbox',
+    'sent_mbox',
+    'junk_mbox',
+    'trash_mbox',
 );
 ```
 
@@ -139,28 +163,6 @@ La pagination n'était pas nécessaire, renseigner une valeur importante
 ```
 // show up to X items in contacts list view
 $config['addressbook_pagesize'] = 2000;
-```
-
-### plugins
-
-Tableau contenant la liste des plugins activés dans le webmail (pour la liste complète des plugins disponibles, voir [plugins](Plugins))
-
-```
-// List of active plugins (in plugins/ directory)
-$config['plugins'] = array(
-    'mel_courrielleur',
-    'mel_commentaire',
-    'mel_logs',
-    'mel');
-```
-
-### skin
-
-Thème a utiliser par défaut (thème recommandé mel_larry)
-
-```
-// skin name: folder from skins/
-$config['skin'] = 'mel_larry';
 ```
 
 ### session_storage
