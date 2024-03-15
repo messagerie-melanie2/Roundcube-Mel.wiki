@@ -20,8 +20,6 @@ NameVirtualHost *:443
         SSLCertificateFile /etc/certs/<certificate-file>.pem
         SSLCACertificateFile /etc/certs/<ca-certificate-file>.pem
 
-        SSLProxyEngine On
-
         <Directory />
                 Options FollowSymLinks
                 AllowOverride None
