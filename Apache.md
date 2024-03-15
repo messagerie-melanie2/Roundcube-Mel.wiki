@@ -91,7 +91,6 @@ En cas d'utilisation d'un mod_php, la configuration de mod_php recommandée, a a
 		<IfModule mod_php7.c>
 			php_flag	display_errors	Off
 			php_flag	log_errors	On
-			# php_value	error_log	logs/errors
 
 			php_value	upload_max_filesize	1024M
 			php_value	post_max_size		1025M
