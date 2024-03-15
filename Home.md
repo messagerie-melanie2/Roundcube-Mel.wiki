@@ -1,12 +1,6 @@
-[Retour doc MCE](https://forge.dgfip.finances.rie.gouv.fr/dinsic/mce/doc/-/wikis/home)
-
 # Documentation Bnum
 
 Pages de documentation du Bnum
-
-## Table des matières
-
-[[_TOC_]]
 
 ## Installation
 
@@ -24,7 +18,7 @@ Le Bnum MCE est basé sur le produit open-source Roundcube. Pour fonctionner voi
 
 ### Mise en place
 
-Récupérer la dernière [release](https://forge.dgfip.finances.rie.gouv.fr/dinsic/mce/webmail/-/releases) depuis le dépôt webmail. L'installation se fera en fonction de l'environnement, mais la release peut directement être utilisé sur le serveur web configuré. Une fois le Bnum en place sur le serveur, il faut passer à la [Configuration](#configuration).
+Récupérer la dernière [release](https://github.com/messagerie-melanie2/Roundcube-Mel/releases) depuis le dépôt webmail. L'installation se fera en fonction de l'environnement, mais la release peut directement être utilisé sur le serveur web configuré. Une fois le Bnum en place sur le serveur, il faut passer à la [Configuration](#configuration).
 
 Une documentation d'installation complète est fournie par Roundcube : [documentation](https://github.com/roundcube/roundcubemail/wiki/Installation)
 
@@ -32,9 +26,9 @@ Une documentation d'installation complète est fournie par Roundcube : [document
 
 Plusieurs configurations sont nécessaires pour un fonctionnement optimal du Bnum : la configuration générale de Roundcube, la configuration des plugins, la configuration de l'ORM :
 
-- Pour la configuration générale, voir [configuration Bnum](Bnum/Configuration)
-- Pour la configuration de l'ORM, voir [configuration orm](https://forge.dgfip.finances.rie.gouv.fr/dinsic/mce/orm/-/wikis/Configuration-de-la-lib-ORM-0.6)
-- Pour la configuration des plugins, voir [plugins du Bnum](Bnum/Plugins)
+- Pour la configuration générale, voir [configuration Bnum](Configuration)
+- Pour la configuration de l'ORM, voir [configuration orm](https://github.com/messagerie-melanie2/ORM-M2/wiki/Configuration-de-la-lib-ORM-0.6)
+- Pour la configuration des plugins, voir [plugins du Bnum](Plugins)
 - Pour la configuration PHP, voir [php](php)
 
 ## Base de données
@@ -43,19 +37,19 @@ Plusieurs configurations sont nécessaires pour un fonctionnement optimal du Bnu
 
 La première chose à faire est de créer une base de données "roundcube" ou "rcube" avec un utilisateur associé.
 
-La base de données Roundcube (base uniquement dédiée au Bnum) s'initialise à partir du script *.initial.sql accessible dans le dossier [SQL](https://forge.dgfip.finances.rie.gouv.fr/dinsic/mce/webmail/-/tree/bnum/SQL)
+La base de données Roundcube (base uniquement dédiée au Bnum) s'initialise à partir du script *.initial.sql accessible dans le dossier [SQL](https://github.com/messagerie-melanie2/Roundcube-Mel/tree/dwp/SQL)
 
-Par exemple pour une base de données PostgreSQL l'initialisation doit se faire à partir du fichier [postgres.initial.sql](https://forge.dgfip.finances.rie.gouv.fr/dinsic/mce/webmail/-/blob/bnum/SQL/postgres.initial.sql)
+Par exemple pour une base de données PostgreSQL l'initialisation doit se faire à partir du fichier [postgres.initial.sql](https://github.com/messagerie-melanie2/Roundcube-Mel/blob/dwp/SQL/postgres.initial.sql)
 
 ### Mise à jour
 
-Le schéma de la base de données Roundcube peut évoluer au fil du temps, il faut alors appliquer des mises à jour à partir des fichiers d'update. Tous les fichiers d'update sont trouvables dans le dossier ayant le nom du type de base de données, par exemple pour [PostgreSQL](https://forge.dgfip.finances.rie.gouv.fr/dinsic/mce/webmail/-/tree/bnum/SQL/postgres).
+Le schéma de la base de données Roundcube peut évoluer au fil du temps, il faut alors appliquer des mises à jour à partir des fichiers d'update. Tous les fichiers d'update sont trouvables dans le dossier ayant le nom du type de base de données, par exemple pour [PostgreSQL](https://github.com/messagerie-melanie2/Roundcube-Mel/tree/dwp/SQL/postgres).
 
 Pour identifier les mises a jour à appliquer il est possible de se référer à la valeur de `roundcube-version` dans la table `system`. Tous les updates après cette date doivent être appliquer.
 
 ## Liste des plugins
 
-Voir [plugins du Bnum](Bnum/Plugins)
+Voir [plugins du Bnum](Plugins)
 
 ## Développement
 
