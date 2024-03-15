@@ -3,7 +3,7 @@
 ## Fichier de configuration
 
 La configuration générale du webmail doit se faire dans le fichier `config/config.inc.php`  
-Voir le fichier d'exemple [config.inc.php](https://github.com/messagerie-melanie2/Roundcube-Mel/blob/master/config/config.inc.php.sample)
+Voir le fichier d'exemple [config.inc.php](https://github.com/messagerie-melanie2/Roundcube-Mel/blob/dwp/config/config.inc.php.sample)
 
 ## Configurations indispensables
 
